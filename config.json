@@ -1,0 +1,8 @@
+{
+    "name": "dbconfig-service",
+    "version": "1.0.149",
+    "private": false,
+    "environment": "production",
+    "build_id": 504,
+    "allow_public_access": true
+}
